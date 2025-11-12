@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAVIS</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="shortcut icon" href="data:image/png;base64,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" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <div id="homepage">
+            <div id="nav">
+                <h1><i class="ri-dribbble-line"></i><b>Navis</b></h1>
+                <div id="tab">
+                    <h4>Home</h4>
+                    <h4>Services</h4>
+                    <h4>About us</h4>
+                    <h4>More links <i style="font-size:20px;" class="ri-arrow-drop-down-line"></i></h4>
+                    
+                </div>
+                <div id="button">
+                    <button>Sing up</button>
+                    <button>Get Started</button>
+                </div>
+            </div>
+            <div id="home-figure">
+                <div id="firm">
+                    <div id="firm1">
+                        <h1>About our firm</h1>
+                    </div>
+                    <div id="firm2">
+                        <h4>At our firm, we pride ourselves on delivering tailored solutions that empower businesses to thrive. With years of experience across various industries, our dedicated team is committed to driving growth and operational excellence.</h4>
+                        <button>Get Started <i class="ri-arrow-right-line"></i></button>
+                        <button>Free Trail</button>
+                    </div>
+                </div>
+                <div id="image"></div>
+            </div>
+        </div>
+        <div id="aboutus">
+            <div id="nav2">
+                <div class="abou">
+                    <h1>95%</h1>
+                    <h3>Complete customer satisfaction</h3>
+                </div>
+                <div class="abou">
+                    <h1>10+</h1>
+                    <h3>Innovation and valuable insight</h3>
+                </div>
+                <div class="abou">
+                    <h1>$10m</h1>
+                    <h3>Highly efficient financial strategies</h3>
+                </div>
+                <div class="abou">
+                    <h1>50m</h1>
+                    <h3>Users worldwide, providing them with</h3>
+                </div>
+            </div>
+            <div id="figure2">
+            <div id="about1">
+                <div id="abou1">
+                    <button>About Us</button>
+                </div>
+                <div id="abou2">
+                    <h1>Unlock our expertise to drive success across industries.</h1>
+                    <h3>With over 15 years of experience, we specialize in delivering tailored solutions that drive success across industries like finance, technology, and operations. Our dedicated team is focused on accelerating growth and helping your business thrive in an ever-changing market.</h3>
+                </div>
+            </div>
+            <div id="about2">
+                <img src="https://cdn.prod.website-files.com/67e9943f2b04b4cf7185670e/67e9943f2b04b4cf71856891_Frame%202147227013.webp" alt=""></div>
+        </div>
+        </div>
+        
+        </div>
+        <div id="expertise">
+            <div id="nav3">
+                <div id="exp1">
+                    <button>EXPERTISE</button>
+                    <h1>Explore our comprehensive service offerings</h1>
+                </div>
+                <div id="exp2">
+                    <h3>Focused on your unique needs, our team delivers solutions that blend deep industry knowledge and cutting-edge strategies to ensure lasting growth.</h3>
+                </div>
+            </div>
+            <div id="figure3">
+                <div class="card">
+                    <img src="https://media.istockphoto.com/id/1367806606/photo/portrait-of-smiling-businessman-standing-in-office.webp?a=1&b=1&s=612x612&w=0&k=20&c=4tLov8CnbibF04dg_VZA2bKviGHmIFfSONlzulDjfw4=" alt="Carter Botosh">
+                    <div class="info">
+                        <h3>Carter Botosh</h3>
+                        <p>Chief Financial Officer</p>
+                    </div>
+                </div>
+            </div>
+            <div id="figure4">
+                <div class="card">
+                    <img src="https://media.istockphoto.com/id/2165425187/photo/portrait-of-a-woman-in-an-office.webp?a=1&b=1&s=612x612&w=0&k=20&c=Nn0pYLaWhUJCW-9fpqR_C60Glc59sGIEXH1H9zSPRg0=" alt="Carter Botosh">
+                    <div class="info">
+                        <h3>Phillip Ekstrom</h3>
+                        <p>Head of Technology</p>
+                    </div>
+                </div>
+            </div>
+            <div id="figure5">
+                <div class="card">
+                    <img src="https://media.istockphoto.com/id/1724657496/photo/smiling-female-korean-corporate-employee-with-digital-device.webp?a=1&b=1&s=612x612&w=0&k=20&c=mEPUhEQlX1pVypvMob2nyfWwImH-6MlzjKWaW_jJ4XU=" alt="Carter Botosh">
+                    <div class="info">
+                        <h3>Ruben Korsgaard</h3>
+                        <p>Head of Technology</p>
+                    </div>
+                </div>
+            </div>
+            <div id="figure6"><div class="card">
+                    <img src="https://media.istockphoto.com/id/1013929020/photo/office-worker.jpg?s=612x612&w=0&k=20&c=0wm1Jp-ZmxU5XZ1f9Hpb_521D84BPEk7x19g3KWDPGE=" alt="Carter Botosh">
+                    <div class="info">
+                        <h3>Jhonson</h3>
+                        <p>Head of Technology</p>
+                    </div>
+                </div></div>
+            <div id="figure7"><div class="card">
+                    <img src="https://media.istockphoto.com/id/1329949256/photo/smiling-young-business-man-leaning-on-a-chair-in-an-office.jpg?s=612x612&w=0&k=20&c=I71cqrg1xxt2HuXoB1rY5V1eazmBPgDQn59JbUnu_O0=" alt="Carter Botosh">
+                    <div class="info">
+                        <h3>Carter Botosh</h3>
+                        <p>Head of Technology</p>
+                    </div>
+                </div></div>
+            <div id="figure8">
+                <div class="card">
+                    <img src="https://media.istockphoto.com/id/2216134192/photo/photo-portrait-of-attractive-young-man-wear-yellow-shirt-confident-pose-folded-hands-modern.jpg?s=612x612&w=0&k=20&c=wj91kkaxu9RVcsleWPKqthu3hywoVpoIrdUoHnHitTg=" alt="Abram Culhane">
+                    <div class="info">
+                        <h3>Abram Culhane</h3>
+                        <p>Financial Officer</p>
+                    </div>
+                </div>
+            </div>
+            <div id="figure9"><div class="card">
+                    <img src="https://media.istockphoto.com/id/1461554840/photo/african-american-businessman-working-in-office.jpg?s=612x612&w=0&k=20&c=k90SPX29nYmvm_I2RMCo4GWRjzJFZiIcRFfmQbNVzWY=" alt="Nolan Dias">
+                    <div class="info">
+                        <h3>Nolan Dias</h3>
+                        <p>Marketing Director</p>
+                    </div>
+                </div></div>
+            <div id="figure10">
+                <div class="card">
+                    <img src="https://media.istockphoto.com/id/2165425195/photo/portrait-of-a-man-in-an-office.webp?a=1&b=1&s=612x612&w=0&k=20&c=JtdS_7qWuY-M2P2tyfS0RXitmvjPCUk6gk9mzUlXJ00=" alt="Jakob Carder">
+                    <div class="info">
+                        <h3>Jakob Carder</h3>
+                        <p>Marketing Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="milestone">
+            <div id="nav4">
+                <div id="mil1">
+                    <button>MILESTONES</button>
+                    <h1>Our journey: key milestones and achievements</h1>
+                </div>
+                <div id="mil2">
+                    <h3>Discover the significant milestones that have shaped our firm. Each achievement reflects our commitment to excellence and growth.</h3>
+                </div>
+            </div>
+            <div id="figure11">
+                <img src="https://cdn.prod.website-files.com/67fe5f5133536290210ff991/67fe5f5233536290210ffb5f_Graphic%20(1).webp" alt="">
+            </div>
+            <div id="figure12">
+                <h3>2008</h3>
+                <h1>Technology Solutions</h1>
+                <h3>Founded with a vision to transform businesses, we started our journey. Our first client project set the stage for future successes.</h3>
+                <h3>Learn More <i class="ri-arrow-right-line"></i></h3>
+                <h3>2014</h3>
+                <h2>Expanding New Horizons</h2>
+                <h3>2019</h3>
+                <h2>Innovating For Excellence</h2>
+                <h3>2021</h3>
+                <h2>Strengthening Partnerships</h2>
+            </div>
+        </div>
+        <div id="ceo">
+            <div id="figure13">
+                <div id="ceo1">
+                    <div id="star1">
+                        <h2><b><i class="ri-loader-2-fill"></i>Logoipsum</b></h2>
+                    </div>
+                    <div id="star2">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+                <div id="ceo2">
+                    <h2>"They Brought Clarity To Complex Problems, Breaking Down Barriers And Delivering Innovative Solutions. I Was Truly Impressed By How Quickly Their Strategies Turned Into Real, Tangible Outcomes, Driving Measurable Growth And Success For Our Business."</h2>
+                    <h3>John Doe CEO, Tech Innovations</h3>
+                </div>
+            </div>
+            <div id="figure14">
+                <img src="https://images.unsplash.com/photo-1562788869-4ed32648eb72?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y2VvfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="">
+            </div>
+        </div>
+        <div id="connect">
+            <div id="section1">
+                <button>CONNECT</button>
+                <h1>Get in touch</h1>
+                <h3>Email:</h3>
+                <h2>Consulting@reddifmail.com</h2>
+                <h3>Phone:</h3>
+                <h2>+1 (123) 456-7890</h2>
+                <h3>Office:</h3>
+                <h2>456 Business Ave, New York, NY 10001</h2>
+                <h3>Follow us:</h3>
+                <div id="icon">
+                    <a href="https://x.com/sujaysingh145/status/1986334360870789385?s=20"><i class="ri-facebook-circle-fill"></i></a>
+                <a href="https://www.linkedin.com/in/sujay-singh-/"><i class="ri-linkedin-fill"></i></a>
+                <a href="https://x.com/sujaysingh145/status/1986334360870789385?s=20"><i class="ri-twitter-x-line"></i></a>
+                <a href="https://www.instagram.com/cod_eandcoffee/"><i class="ri-instagram-line"></i></a>
+                </div>
+
+            </div>
+            <div id="section2">
+                <img src="https://i.pinimg.com/1200x/fd/b0/1a/fdb01a243829a99825db55e0645a3411.jpg" alt="">
+            </div>
+        </div>
+        <footer>
+            <div id="nav5">
+                <div id="eng"><h4><i class="ri-global-line"></i>English (UK)<i class="ri-arrow-down-s-line"></i></h4></div>
+                <div id="mi">
+                    <i class="ri-copyright-line"></i> 2024 Navis. All right Reserved
+                </div>
+                <div id="icon">
+                    <a href="https://x.com/sujaysingh145/status/1986334360870789385?s=20"><i class="ri-facebook-circle-fill"></i></a>
+                <a href="https://www.linkedin.com/in/sujay-singh-/"><i class="ri-linkedin-fill"></i></a>
+                <a href="https://x.com/sujaysingh145/status/1986334360870789385?s=20"><i class="ri-twitter-x-line"></i></a>
+                <a href="https://www.instagram.com/cod_eandcoffee/"><i class="ri-instagram-line"></i></a>
+                </div>
+            </div>
+            <div id="section3">
+                <h1><i class="ri-dribbble-line"></i>Navis</h1>
+                <h2>Subscribe to our news later</h2>
+                <div class="subscribe-box">
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                    <button id="subscribeBtn">Subscribe</button>
+                </div>
+                
+            </div>
+            <div id="section4">
+                <h3>Quick Links</h3>
+                <h4>Home Page</h4>
+                <h4>Our Services</h4>
+                <h4>Contact Us</h4>
+                <h4>Blog Posts</h4>
+                <h4>Case Studies</h4>
+            </div>
+            <div id="section5">
+                <h3>Connect With Us</h3>
+                <h4>linkedIn Page</h4>
+                <h4>Twitter Feed</h4>
+                <h4>Facebook Page</h4>
+                <h4>Instagram Profile</h4>
+                <h4>Youtube Channel</h4>
+            </div>
+            <div id="section6">
+                <h3>Developers</h3>
+                <h4>Salestore.dev</h4>
+                <h4>API Documentation</h4>
+                <h4>Office Hours</h4>
+                
+            </div>
+        </footer>
+
+    </main>
+    
+</body>
+</html>

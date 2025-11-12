@@ -1,0 +1,633 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+@font-face {
+    font-family: Metro;
+    src: url(./Metropolis-Regular.otf);
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Metro;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color:#ffffff;
+    padding: 20px;
+}
+#homepage{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    padding: 10px;
+    grid-gap: 10px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 70px 1fr;
+    grid-template-areas: "nav" "home-figure";
+    
+    
+
+}
+
+#homepage #nav{
+    background-color: #ffffff;
+    grid-area: nav;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    
+}
+#nav #tab{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+#nav h1{
+    font-weight: 600;
+}
+#nav h4{
+    font-size: 20px;
+    font-weight: 300;
+}
+#nav #button button{
+    padding: 20px ;
+    border-radius: 50px;
+    border-color: royalblue;
+    background-color:transparent;
+    font-size: 18px;
+    color: royalblue;
+    font-weight: 300;
+    
+}
+#nav #button button:hover{
+    background-color: royalblue;
+    border-color: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#homepage #home-figure{
+    background-color: rgb(240, 240, 241);
+    grid-area: home-figure;
+    border-radius: 40px;
+    
+}
+#home-figure #image{
+    height: 450px;
+    width: 1600px;
+    margin: 20px;
+    border-radius: 50px;
+    background-image: url(https://cdn.prod.website-files.com/688099378cdd2af798fddd5a/6881fafa3d02208e63862113_About%20hero-p-2000.webp);
+    background-size:cover;
+    background-position: bottom;
+    
+}
+#firm1 h1{
+    font-size: 45px;
+    font-weight: 700;
+
+}
+#firm2 h4{
+    font-size: 25px;
+    font-weight: 300;
+}
+#home-figure #firm{
+    gap: 300px;
+    padding: 20px;
+    display: flex;
+}
+#firm button{
+     padding: 20px ;
+    border-radius: 50px;
+    border-color: royalblue;
+    background-color:transparent;
+    font-size: 18px;
+    color: royalblue;
+    font-weight: 300;
+    margin-top: 20px;
+    margin-right: 10px;
+
+}
+#firm button:hover{
+    background-color: royalblue;
+    border-color: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#aboutus{
+    height: 120%;
+    width: 100%;
+    display: grid;
+    grid-gap: 10px;
+    padding: 10px;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30% 1fr;
+    grid-template-areas: "nav2" "figure2";
+}
+#aboutus #nav2{
+    grid-area: nav2;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#nav2 .abou h1{
+    font-size: 60px;
+    font-weight: 700;
+}
+#nav2 .abou h3{
+    font-size: 20px;
+    font-weight: 400;
+}
+#figure2{
+    background-color:  rgb(240, 240, 241);
+    grid-area: figure2;
+    display: flex;
+    border-radius: 50px;
+    padding: 50px;
+    
+}
+#abou1 button{
+      padding: 20px ;
+    border-radius: 50px;
+    border-color: black;
+    background-color:transparent;
+    font-size: 18px;
+    color: black;
+    font-weight: 300;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+#abou2{
+    margin-top: 100px;
+    padding-right: 200px;
+
+}
+#abou2 h1{
+    font-size: 50px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+#abou2 h3{
+    font-size: 25px;
+    font-weight: 300;
+}
+#about2 img{
+    border-radius: 50px;
+}
+#expertise{
+    
+    height: 150%;
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 20% 40% 40%;
+    grid-template-areas: "nav3 nav3 nav3 nav3" "figure3 figure4 figure5 figure6" "figure7 figure8 figure9 figure10";
+    grid-gap: 20px;
+}
+#expertise #nav3{
+    grid-area: nav3;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+#exp1 button{
+    padding: 20px;
+    border-radius: 50px;
+    border-color: black;
+    background-color:transparent;
+    font-size: 18px;
+    color: black;
+    font-weight: 200;
+    
+    
+}
+#exp1 h1{
+    font-size: 50px;
+    font-weight: 400;
+    margin-top: 20px;
+    
+}
+#exp2 h3{
+    font-weight: 300;
+}
+#expertise #figure3{
+    
+    grid-area: figure3;
+    display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   
+  border-radius: 20px;  
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.card .info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  transform: translateY(100%);
+  opacity: 0;
+  transition: 0.4s ease;
+}
+#figure:hover  {
+  transform: scale(1.05);
+  filter: brightness(70%);
+}
+.card:hover .info {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.info h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.info p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+#expertise #figure4{
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    grid-area: figure4;
+}
+#expertise #figure5{
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    
+    grid-area: figure5;
+}
+#expertise #figure6{
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    
+    grid-area: figure6;
+}
+#expertise #figure7{
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    
+    grid-area: figure7;
+}
+#expertise #figure8{
+    
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    grid-area: figure8;
+}
+#expertise #figure9{
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    
+    grid-area: figure9;
+}
+#expertise #figure10{
+     display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+    grid-area: figure10;
+}
+
+#milestone{
+    height: 100%;
+    width:100%;
+    /* padding: 10px; */
+    margin-top: 50px;
+    border-radius: 50px;
+    background-color: rgb(233, 235, 235);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 20% 1fr;
+    grid-gap: 10px;
+    grid-template-areas: "nav3 nav3" "figure11 figure12";
+}
+#milestone #nav4{
+    margin-top: 20px;
+    margin-left: 40px;
+    grid-area: nav3;
+    display: flex;
+    justify-content: space-around;
+}
+#nav4 #mil2{
+    width: 50%;
+    margin-top: 50px;
+}
+#mil2 h3{
+    font-weight: 300;
+}
+#mil1 h1{
+    font-weight: 500;
+}
+#nav4 #mil1{
+    padding-right: 70px;
+}
+#nav4 #mil1 button{
+    padding: 20px;
+    border-radius: 50px;
+    font-size: 17px;
+    margin-bottom: 30px ;
+}
+#milestone #figure11{
+    
+    grid-area: figure11;
+}
+#figure11 img{
+    margin: 100px;
+    height: 70%;
+    width: 70%;
+    transform: translateY(-50px);
+    border-radius: 50px;
+}
+#milestone #figure12{
+    grid-area: figure12;
+    padding: 60px;
+}
+#figure12 h3{
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+#figure12 h1{
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+#figure12 h2{
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+#ceo{
+    height: 70%;
+    width: 100%;
+    padding: 10px;
+    
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas: "figure13 figure14";
+}
+#ceo1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+#star1{
+    font-size: 20px;
+    padding-left: 40px;
+    margin-top: 20px;
+}
+#ceo2{
+    margin-top: 100px;
+    margin-left: 40px;
+}
+#ceo2 h2{
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+#ceo2 h3{
+    font-weight: 300;
+    color: #8f8e8e;
+    font-size: 25px;
+}
+#star2 i{
+    font-size: 20px;
+    color: royalblue;
+    
+}
+#ceo #figure13{
+    grid-area: figure13;
+}
+#ceo #figure14{
+    
+    grid-area: figure14;
+}
+#figure14 img{
+     margin: 100px;
+    height: 70%;
+    width: 70%;
+    transform: translateY(-50px);
+    border-radius: 50px;
+}
+#connect{
+    height: 80%;
+    width: 100%;
+    padding: 10px;
+    
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas: "section1 section2";
+}
+#connect #section1{
+    
+    grid-area: section1;
+    margin-left: 20px;
+}
+#section1 button{
+    padding: 20px;
+    border-radius: 50px;
+    font-size: 17px;
+    margin-top: 20px;
+}
+#section1 h1{
+    font-weight: 500;
+    margin-top: 20px;
+}
+#section1 h2{
+    font-weight: 500;
+    margin-top: 20px;
+}
+#section1 h3{
+    font-weight: 300;
+    color: #8f8e8e;
+    margin-top: 20px;
+}
+#section1 a{
+    text-decoration: none;
+    font-size: 20px;
+    padding-right: 20px;
+    color: #2c2b2b;
+}
+#section1 #icon{
+    margin-top: 20px;
+    
+    
+}
+
+#connect #section2{
+   
+    grid-area: section2;
+}
+#section2 img{
+    margin: 50px;
+    height: 60%;
+    width: 70%;
+    transform: translateX(50px);
+    border-radius: 50px;
+}
+
+footer{
+    height: 70%;
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(33, 33, 33);
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 30% 1fr 1fr 1fr;
+    grid-template-rows:  1fr 70px;
+    grid-template-areas: "section3 section4 section5 section6" "nav5 nav5 nav5 nav5";
+    color: white;
+    border-radius: 25px;
+}
+footer #nav5{
+    grid-area: nav5;
+}
+#nav5 {
+    display: flex;
+    justify-content:space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+    
+}
+#nav5 #eng h4{
+    font-weight: 100;
+}
+#nav5 #icon a{
+    font-size: 25px;
+    text-decoration: none;
+    color: #8f8e8e;
+    padding-right: 20px;
+}
+#connect #section3{
+    background-color: rgb(208, 180, 160);
+    grid-area: section3;
+    
+}
+#section3{
+    padding: 25px;
+}
+#section3 h1{
+    margin-bottom: 20px;
+}
+#section3 h2{
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+#section3 .subscribe-box button{
+    padding: 10px 16px;
+    border-radius: 50px;
+    font-size: 17px;
+    margin-top: 20px;
+    color: white;
+    background-color: royalblue;
+    border: transparent;
+    cursor: pointer;
+}
+#section3 .subscribe-box button:hover{
+    background-color: #fff;
+    color: black;
+}
+#section3 .subscribe-box input{
+     padding: 10px 16px;
+    border-radius: 50px;
+    font-size: 17px;
+    margin-top: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(63, 63, 63);
+    border: transparent;
+}
+#section3 h4{
+    margin-top: 100px;
+}
+#connect #section4{
+    background-color: rgb(208, 180, 160);
+    grid-area: section4;
+    
+}
+#section4 {
+    padding: 60px;
+}
+#section4 h3{
+    font-weight: 400;
+    padding-bottom: 20px;
+
+}
+#section4 h4{
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+#connect #section5{
+    background-color: rgb(208, 180, 160);
+    grid-area: section5;
+}
+#section5 {
+    padding: 60px;
+}
+#section5 h3{
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+#section5 h4{
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+#connect #section6{
+    background-color: rgb(208, 180, 160);
+    grid-area: section6;
+}
+#section6 {
+    padding: 60px;
+}
+#section6 h3{
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+#section6 h4{
+    font-weight: 400;
+    padding-bottom: 20px;
+}
